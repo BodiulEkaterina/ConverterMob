@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Расстояние</item>
+        <item>Информация</item>
+    </string-array>
+
+    <string-array name="distance_units">
+        <item>Миллиметры (mm)</item>
+        <item>Сантиметры (cm)</item>
+        <item>Метры (m)</item>
+        <item>Километры (km)</item>
+    </string-array>
+
+    <string-array name="data_units">
+        <item>Биты (bit)</item>
+        <item>Байты (B)</item>
+        <item>Килобайты (KB)</item>
+        <item>Мегабайты (MB)</item>
+        <item>Гигабайты (GB)</item>
+    </string-array>
+</resources>

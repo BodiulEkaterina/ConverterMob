@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="input_hint">Введите число</string>
+    <string name="result_label">Результат:</string>
+    <string name="convert_button">Конвертировать</string>
+    <string name="input_value">Входное значение:</string>
+    <string name="from_unit">Из единицы:</string>
+    <string name="to_unit">В единицу:</string>
+    <string name="error_empty">Ошибка: Введите число</string>
+    <string name="error_not_number">Ошибка: Введите корректное число</string>
+    <string name="error_negative">Ошибка: Значение не может быть отрицательным</string>
+
+    <!-- Единицы расстояния -->
+    <string name="mm">Миллиметры (mm)</string>
+    <string name="cm">Сантиметры (cm)</string>
+    <string name="m">Метры (m)</string>
+    <string name="km">Километры (km)</string>
+
+    <!-- Единицы информации -->
+    <string name="bit">Биты (bit)</string>
+    <string name="bytes">Байты (B)</string>
+    <string name="kb">Килобайты (KB)</string>
+    <string name="mb">Мегабайты (MB)</string>
+    <string name="gb">Гигабайты (GB)</string>
+
+    <!-- Категории -->
+    <string name="category_distance">Расстояние</string>
+    <string name="category_data">Информация</string>
+</resources>
